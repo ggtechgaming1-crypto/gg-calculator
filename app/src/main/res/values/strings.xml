@@ -1,0 +1,22 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">GG Calculator</string>
+
+    <!-- Tabs / screens -->
+    <string name="tab_calculator">Calculator</string>
+    <string name="tab_converter">Converter</string>
+
+    <!-- Calculator -->
+    <string name="result_hint">0</string>
+    <string name="ac">AC</string>
+    <string name="del">DEL</string>
+
+    <!-- Accessibility -->
+    <string name="cd_clear">Clear</string>
+    <string name="cd_delete">Delete</string>
+    <string name="cd_history">History</string>
+
+    <!-- Errors -->
+    <string name="error_invalid_expression">Invalid expression</string>
+    <string name="error_divide_by_zero">Cannot divide by zero</string>
+</resources>
